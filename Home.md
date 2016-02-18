@@ -9,3 +9,5 @@ Learning Resources:
 [Devise](https://github.com/plataformatec/devise)
 
 [Rails Naming Conventions](http://itsignals.cascadia.com.au/?p=7)
+
+[More Rails Naming Conventions](https://gist.github.com/iangreenleaf/b206d09c587e8fc6399e)
